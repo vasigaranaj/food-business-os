@@ -1,0 +1,6 @@
+{
+  "name": "FoodFlow",
+  "description": "Visual nodal restaurant profit calculator and unit-economics studio with live penny-by-penny P&L, menu engineering, offer simulation, EBITDA, and ROI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
